@@ -1,7 +1,7 @@
 # Caleb Nykamp
 
 **Mathematics & Computer Science @ the University of Michigan**  
-**Quantitative Finance · Statistical Modeling · AI/ML · Research Engineering**
+**Quantitative Finance · Statistical Modeling · AI/ML · Research Engineering · Medicine**
 
 I build mathematical models and software systems for complex, data-driven problems. My interests center on quantitative finance and statistical research, with complementary work in machine learning, multimodal systems, and research infrastructure.
 
@@ -22,7 +22,6 @@ I care about rigorous assumptions, out-of-sample evaluation, reproducibility, an
 - **NBA forecasting research** — studying sequential team-strength estimation and whether it adds predictive information beyond calibrated market probabilities.
 - **Numerai research** — developing and evaluating machine-learning approaches for financial prediction, with emphasis on leakage control and out-of-sample validation.
 
-These are independent research efforts in progress. I do not present backtest results as evidence of live trading performance.
 
 ### AI, systems & research tooling
 
