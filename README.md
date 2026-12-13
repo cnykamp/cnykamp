@@ -30,6 +30,11 @@ I care about rigorous assumptions, out-of-sample evaluation, reproducibility, an
 
 **Public engineering project:** [ARC-CogLoad Annotation Platform](https://github.com/cnykamp/cogload-annotation-platform) — a Python/Flask research prototype with an isolated synthetic-data demo and documented limitations. No participant data is included.
 
+### Healthcare technology & computational research
+
+- **Computational corneal research** — developing reproducible image-analysis and graph-based stochastic-modeling workflows for corneal endothelial microscopy and spatial cell-loss dynamics. [Project repository](https://github.com/cnykamp/corneal-segmentation-sandbox).
+- **Healthcare AI/ML interests** — exploring how machine learning, multimodal data systems, and agentic research tools can support biomedical analysis and healthcare workflows, with emphasis on validation, reproducibility, and responsible interpretation.
+
 ## Technical toolkit
 
 **Languages:** C++, C, Python, Java, TypeScript/JavaScript, SQL, Go  
